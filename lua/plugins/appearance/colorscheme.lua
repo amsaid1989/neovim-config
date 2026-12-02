@@ -6,9 +6,17 @@ return {
     dependencies = {
       "rktjmp/lush.nvim",
     },
+    -- config = function()
+    --   -- load the colorscheme here
+    --   vim.cmd([[colorscheme bluloco]])
+    -- end,
+  },
+  {
+    "heritage-themes/heritage-themes.nvim",
+    lazy = false,
+    priority = 1000,
     config = function()
-      -- load the colorscheme here
-      vim.cmd([[colorscheme bluloco]])
+      vim.cmd.colorscheme("heritage-holi-night")
     end,
   },
 }
