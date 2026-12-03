@@ -16,7 +16,7 @@ return {
     lazy = false,
     priority = 1000,
     config = function()
-      vim.cmd.colorscheme("heritage-holi-night")
+      vim.cmd.colorscheme("heritage-mughal-night")
     end,
   },
 }
